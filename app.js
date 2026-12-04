@@ -10,7 +10,7 @@ function triggerHaptic(type = 'light') {
     }
 }
 
-// 1. ТЕМА
+// 1. тема
 function applyTheme(isLight) {
     if (isLight) {
         document.body.classList.add('light-theme');
