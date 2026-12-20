@@ -8,8 +8,8 @@ from aiogram import Bot, Dispatcher, F, types
 from aiogram.filters import CommandStart
 from aiogram.utils.keyboard import InlineKeyboardBuilder
 
-TOKEN = "8791410538:AAEaGwZSR6O6mzoPxglRXF4vcECHTn4EcXY"
-ADMIN_ID = 6592791153  # Ваш ID
+TOKEN = "?"
+ADMIN_ID = ?  # Ваш ID
 
 logging.basicConfig(level=logging.INFO)
 
